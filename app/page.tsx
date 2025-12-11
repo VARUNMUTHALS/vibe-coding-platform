@@ -22,6 +22,7 @@ export default async function Page() {
         <Header className="flex items-center w-full" />
         <ul className="flex space-x-5 font-mono text-sm tracking-tight px-1 py-2 md:hidden">
           <TabItem tabId="chat">Chat</TabItem>
+          <TabItem tabId="simulator">Simulator</TabItem>
           <TabItem tabId="preview">Preview</TabItem>
           <TabItem tabId="file-explorer">File Explorer</TabItem>
           <TabItem tabId="logs">Logs</TabItem>
@@ -31,6 +32,19 @@ export default async function Page() {
         <div className="flex flex-1 w-full overflow-hidden pt-2 md:hidden">
           <TabContent tabId="chat" className="flex-1">
             <Chat className="flex-1 overflow-hidden" />
+          </TabContent>
+          <TabContent tabId="simulator" className="flex-1">
+            <div className="flex items-center justify-center h-full">
+              <div className="text-center p-8">
+                <h3 className="text-lg font-semibold mb-2">Flight Simulator</h3>
+                <p className="text-muted-foreground mb-4">
+                  For the best experience, please open the simulator on a larger screen.
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  Navigate to /simulator on desktop or tablet.
+                </p>
+              </div>
+            </div>
           </TabContent>
           <TabContent tabId="preview" className="flex-1">
             <Preview className="flex-1 overflow-hidden" />
